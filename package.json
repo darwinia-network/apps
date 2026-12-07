@@ -50,6 +50,8 @@
     "vite": "^6.4.6"
   },
   "resolutions": {
-    "cross-spawn": "7.1.2"
+    "cross-spawn": "7.1.2",
+    "glob": "14.0.6",
+    "sucrase": "3.35.1"
   }
 }
